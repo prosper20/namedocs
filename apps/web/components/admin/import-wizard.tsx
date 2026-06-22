@@ -4,6 +4,7 @@ import { useActionState, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { analyzeImport, commitImport, type AnalyzeResult, type CommitState } from '@/lib/import/actions';
 import { buttonVariants } from '@/components/ui/button';
+import { DownloadIcon } from 'lucide-react';
 import { cn } from '@/lib/cn';
 
 const statusColor: Record<string, string> = {
@@ -11,6 +12,50 @@ const statusColor: Record<string, string> = {
   update: 'text-fd-warning',
   error: 'text-fd-destructive',
 };
+
+// Every column the importer understands. Header casing is normalised on parse,
+// so these match `lib/import/process.ts` exactly.
+const TEMPLATE_COLUMNS = [
+  'name',
+  'slug',
+  'meaning',
+  'origin',
+  'pronunciation',
+  'ipa',
+  'gender',
+  'language',
+  'country',
+  'categories',
+  'meaningCategories',
+] as const;
+
+// Sample rows that import with zero errors on any database: `name` is present,
+// genders are valid enums, categories are created on the fly, and language/country
+// are left blank (they require slugs that already exist — fill them in yourself).
+const TEMPLATE_ROWS: string[][] = [
+  ['Amara', '', 'grace and mercy', 'Igbo', 'ah-MAH-rah', 'aˈmara', 'FEMALE', '', '', 'Traditional Names', 'Names Meaning Grace'],
+  ['Zaire', '', 'from the great river', 'African', 'zah-EER', '', 'MALE|UNISEX', '', '', 'Modern Names|Place Names', ''],
+  ['Sora', '', 'sky', 'Japanese', 'SOH-rah', '', 'UNISEX', '', '', 'Nature Names', 'Names Meaning Sky'],
+];
+
+function toCsv(rows: string[][]): string {
+  const esc = (v: string) => (/[",\n\r]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v);
+  return rows.map((r) => r.map(esc).join(',')).join('\r\n') + '\r\n';
+}
+
+function downloadSampleCsv() {
+  const csv = toCsv([[...TEMPLATE_COLUMNS], ...TEMPLATE_ROWS]);
+  // Prepend a BOM so Excel reads UTF-8 (IPA characters) correctly.
+  const blob = new Blob(['﻿' + csv], { type: 'text/csv;charset=utf-8;' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'namedocs-import-template.csv';
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+}
 
 export function ImportWizard() {
   const router = useRouter();
@@ -40,6 +85,20 @@ export function ImportWizard() {
           <code>gender</code>, <code>language</code> (slug), <code>country</code> (slug),{' '}
           <code>categories</code>, <code>meaningCategories</code> (pipe or comma separated).
         </p>
+        <div className="flex flex-col gap-1">
+          <button
+            type="button"
+            onClick={downloadSampleCsv}
+            className={cn(buttonVariants({ variant: 'outline', size: 'sm' }), 'gap-1.5 self-start')}
+          >
+            <DownloadIcon className="size-4" /> Download sample template
+          </button>
+          <p className="text-xs text-fd-muted-foreground">
+            The template includes every column and imports cleanly as-is. Leave{' '}
+            <code>language</code>/<code>country</code> blank or use existing slugs (e.g.{' '}
+            <code>yoruba</code>, <code>nigeria</code>).
+          </p>
+        </div>
         <input
           ref={fileRef}
           type="file"
