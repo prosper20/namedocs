@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "singleQuote": true,
+  "embeddedLanguageFormatting": "auto",
+  "ignorePatterns": [
+    "CHANGELOG.md",
+    "pnpm-lock.yaml",
+    "**/test/out/**/*",
+    "**/test/fixtures/**/*.output.*",
+    "**/test/fixtures/**/*.out.*",
+    "packages/core/test/fixtures/page-trees/**/*.json",
+    "apps/web/.next/**/*"
+  ]
+}

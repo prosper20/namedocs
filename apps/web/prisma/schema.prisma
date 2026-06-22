@@ -1,0 +1,445 @@
+// NameDocs database schema — a knowledge graph of names.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ---------------------------------------------------------------------------
+// Auth & users
+// ---------------------------------------------------------------------------
+
+enum Role {
+  USER
+  ADMIN
+}
+
+model User {
+  id            String      @id @default(cuid())
+  name          String?
+  email         String      @unique
+  emailVerified DateTime?
+  image         String?
+  passwordHash  String?
+  role          Role        @default(USER)
+  accounts      Account[]
+  sessions      Session[]
+  savedNames    SavedName[]
+  createdAt     DateTime    @default(now())
+  updatedAt     DateTime    @updatedAt
+}
+
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String? @db.Text
+  access_token      String? @db.Text
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String? @db.Text
+  session_state     String?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+  @@index([userId])
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model VerificationToken {
+  identifier String
+  token      String
+  expires    DateTime
+
+  @@unique([identifier, token])
+}
+
+// ---------------------------------------------------------------------------
+// Geography (Continent -> Region -> Country)
+// ---------------------------------------------------------------------------
+
+model Continent {
+  id          String     @id @default(cuid())
+  slug        String     @unique
+  name        String
+  description String?    @db.Text
+  regions     Region[]
+  countries   Country[]
+  names       Name[]
+  createdAt   DateTime   @default(now())
+  updatedAt   DateTime   @updatedAt
+}
+
+model Region {
+  id          String     @id @default(cuid())
+  slug        String     @unique
+  name        String
+  description String?    @db.Text
+  continentId String
+  continent   Continent  @relation(fields: [continentId], references: [id])
+  countries   Country[]
+  names       Name[]
+  createdAt   DateTime   @default(now())
+  updatedAt   DateTime   @updatedAt
+
+  @@index([continentId])
+}
+
+model Country {
+  id          String            @id @default(cuid())
+  slug        String            @unique
+  name        String
+  iso2        String?           @unique
+  description String?           @db.Text
+  regionId    String?
+  region      Region?           @relation(fields: [regionId], references: [id])
+  continentId String
+  continent   Continent         @relation(fields: [continentId], references: [id])
+  languages   CountryLanguage[]
+  names       Name[]
+  createdAt   DateTime          @default(now())
+  updatedAt   DateTime          @updatedAt
+
+  @@index([regionId])
+  @@index([continentId])
+}
+
+// ---------------------------------------------------------------------------
+// Languages (LanguageFamily -> Language, Country <-> Language)
+// ---------------------------------------------------------------------------
+
+model LanguageFamily {
+  id          String     @id @default(cuid())
+  slug        String     @unique
+  name        String
+  description String?    @db.Text
+  languages   Language[]
+  createdAt   DateTime   @default(now())
+  updatedAt   DateTime   @updatedAt
+}
+
+model Language {
+  id          String            @id @default(cuid())
+  slug        String            @unique
+  name        String
+  description String?           @db.Text
+  familyId    String?
+  family      LanguageFamily?   @relation(fields: [familyId], references: [id])
+  countries   CountryLanguage[]
+  names       Name[]
+  createdAt   DateTime          @default(now())
+  updatedAt   DateTime          @updatedAt
+
+  @@index([familyId])
+}
+
+model CountryLanguage {
+  countryId  String
+  languageId String
+  country    Country  @relation(fields: [countryId], references: [id], onDelete: Cascade)
+  language   Language @relation(fields: [languageId], references: [id], onDelete: Cascade)
+
+  @@id([countryId, languageId])
+  @@index([languageId])
+}
+
+// ---------------------------------------------------------------------------
+// Category graph
+// ---------------------------------------------------------------------------
+
+enum Gender {
+  MALE
+  FEMALE
+  UNISEX
+}
+
+model MeaningCategory {
+  id          String                @id @default(cuid())
+  slug        String                @unique
+  name        String
+  description String?               @db.Text
+  names       NameMeaningCategory[]
+  createdAt   DateTime              @default(now())
+  updatedAt   DateTime              @updatedAt
+}
+
+model Category {
+  id          String         @id @default(cuid())
+  slug        String         @unique
+  name        String
+  kind        String?
+  description String?        @db.Text
+  parentId    String?
+  parent      Category?      @relation("CategoryTree", fields: [parentId], references: [id])
+  children    Category[]     @relation("CategoryTree")
+  names       NameCategory[]
+  createdAt   DateTime       @default(now())
+  updatedAt   DateTime       @updatedAt
+
+  @@index([parentId])
+}
+
+model Religion {
+  id          String         @id @default(cuid())
+  slug        String         @unique
+  name        String
+  description String?        @db.Text
+  names       NameReligion[]
+  createdAt   DateTime       @default(now())
+  updatedAt   DateTime       @updatedAt
+}
+
+// ---------------------------------------------------------------------------
+// Name (the hub entity)
+// ---------------------------------------------------------------------------
+
+model Name {
+  id            String   @id @default(cuid())
+  slug          String   @unique
+  name          String
+  meaning       String?  @db.Text
+  origin        String?
+  pronunciation String?
+  ipa           String?
+  history       String?  @db.Text
+  usage         String?  @db.Text
+  genders       Gender[]
+
+  // Denormalized geo/language FKs for fast indexed browse queries.
+  languageId  String?
+  language    Language?  @relation(fields: [languageId], references: [id])
+  countryId   String?
+  country     Country?   @relation(fields: [countryId], references: [id])
+  regionId    String?
+  region      Region?    @relation(fields: [regionId], references: [id])
+  continentId String?
+  continent   Continent? @relation(fields: [continentId], references: [id])
+
+  meaningCategories NameMeaningCategory[]
+  categories        NameCategory[]
+  religions         NameReligion[]
+  articles          ArticleName[]
+  references        Reference[]
+  famousPeople      FamousPerson[]
+  faqs              Faq[]
+  savedBy           SavedName[]
+
+  // Self-relations (variants / nicknames / related / similar)
+  relationsFrom NameRelation[] @relation("RelationFrom")
+  relationsTo   NameRelation[] @relation("RelationTo")
+
+  // SEO
+  seoTitle        String?
+  metaDescription String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([languageId])
+  @@index([countryId])
+  @@index([regionId])
+  @@index([continentId])
+  @@index([createdAt])
+  @@index([name])
+}
+
+enum NameRelationType {
+  VARIANT
+  NICKNAME
+  RELATED
+  SIMILAR
+}
+
+model NameRelation {
+  id     String           @id @default(cuid())
+  type   NameRelationType
+  fromId String
+  toId   String
+  from   Name             @relation("RelationFrom", fields: [fromId], references: [id], onDelete: Cascade)
+  to     Name             @relation("RelationTo", fields: [toId], references: [id], onDelete: Cascade)
+
+  @@unique([fromId, toId, type])
+  @@index([fromId, type])
+  @@index([toId, type])
+}
+
+model NameMeaningCategory {
+  nameId     String
+  categoryId String
+  name       Name            @relation(fields: [nameId], references: [id], onDelete: Cascade)
+  category   MeaningCategory @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+
+  @@id([nameId, categoryId])
+  @@index([categoryId])
+}
+
+model NameCategory {
+  nameId     String
+  categoryId String
+  name       Name     @relation(fields: [nameId], references: [id], onDelete: Cascade)
+  category   Category @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+
+  @@id([nameId, categoryId])
+  @@index([categoryId])
+}
+
+model NameReligion {
+  nameId     String
+  religionId String
+  name       Name     @relation(fields: [nameId], references: [id], onDelete: Cascade)
+  religion   Religion @relation(fields: [religionId], references: [id], onDelete: Cascade)
+
+  @@id([nameId, religionId])
+  @@index([religionId])
+}
+
+model FamousPerson {
+  id          String  @id @default(cuid())
+  nameId      String
+  fullName    String
+  description String?
+  name        Name    @relation(fields: [nameId], references: [id], onDelete: Cascade)
+
+  @@index([nameId])
+}
+
+model Reference {
+  id       String  @id @default(cuid())
+  nameId   String
+  title    String
+  url      String?
+  citation String?
+  name     Name    @relation(fields: [nameId], references: [id], onDelete: Cascade)
+
+  @@index([nameId])
+}
+
+model Faq {
+  id        String   @id @default(cuid())
+  nameId    String?
+  articleId String?
+  question  String
+  answer    String   @db.Text
+  name      Name?    @relation(fields: [nameId], references: [id], onDelete: Cascade)
+  article   Article? @relation(fields: [articleId], references: [id], onDelete: Cascade)
+
+  @@index([nameId])
+  @@index([articleId])
+}
+
+// ---------------------------------------------------------------------------
+// Articles (CMS — expanded in Phase 8)
+// ---------------------------------------------------------------------------
+
+enum ArticleStatus {
+  DRAFT
+  PUBLISHED
+  SCHEDULED
+}
+
+model Article {
+  id              String            @id @default(cuid())
+  slug            String            @unique
+  title           String
+  excerpt         String?
+  contentJson     Json?
+  contentHtml     String            @db.Text
+  status          ArticleStatus     @default(DRAFT)
+  publishedAt     DateTime?
+  scheduledFor    DateTime?
+  featuredMediaId String?
+  featuredMedia   Media?            @relation(fields: [featuredMediaId], references: [id])
+  seoTitle        String?
+  metaDescription String?
+  names           ArticleName[]
+  faqs            Faq[]
+  revisions       ArticleRevision[]
+  createdAt       DateTime          @default(now())
+  updatedAt       DateTime          @updatedAt
+
+  @@index([status])
+  @@index([publishedAt])
+  @@index([scheduledFor])
+}
+
+model ArticleRevision {
+  id          String   @id @default(cuid())
+  articleId   String
+  title       String
+  contentJson Json?
+  article     Article  @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  createdAt   DateTime @default(now())
+
+  @@index([articleId])
+}
+
+model Media {
+  id          String    @id @default(cuid())
+  url         String
+  pathname    String
+  contentType String?
+  width       Int?
+  height      Int?
+  alt         String?
+  articles    Article[]
+  createdAt   DateTime  @default(now())
+
+  @@index([createdAt])
+}
+
+model ArticleName {
+  articleId String
+  nameId    String
+  article   Article @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  name      Name    @relation(fields: [nameId], references: [id], onDelete: Cascade)
+
+  @@id([articleId, nameId])
+  @@index([nameId])
+}
+
+// ---------------------------------------------------------------------------
+// User collections
+// ---------------------------------------------------------------------------
+
+model Import {
+  id         String   @id @default(cuid())
+  filename   String
+  entityType String   @default("name")
+  status     String   @default("COMMITTED")
+  totalRows  Int      @default(0)
+  inserted   Int      @default(0)
+  updated    Int      @default(0)
+  skipped    Int      @default(0)
+  report     Json?
+  createdAt  DateTime @default(now())
+
+  @@index([createdAt])
+}
+
+model SavedName {
+  userId    String
+  nameId    String
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  name      Name     @relation(fields: [nameId], references: [id], onDelete: Cascade)
+
+  @@id([userId, nameId])
+  @@index([nameId])
+}

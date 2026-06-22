@@ -1,0 +1,14 @@
+packages:
+  - packages/*
+  - apps/*
+allowBuilds:
+  '@parcel/watcher': false
+  core-js: false
+  esbuild: false
+  msw: false
+  protobufjs: false
+  sharp: false
+  vue-demi: false
+  '@prisma/client': true
+  prisma: true
+  '@prisma/engines': true
