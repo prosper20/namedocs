@@ -7,12 +7,12 @@ import { browseTiles, homeFaqs, popularLanguages, site } from '@/lib/site';
 import { cn } from '@/lib/cn';
 import { buttonVariants } from '@/components/ui/button';
 import { JsonLd } from '@/components/seo/json-ld';
-import { organizationSchema, websiteSchema } from '@/lib/jsonld';
+import { faqPage, organizationSchema, websiteSchema } from '@/lib/jsonld';
 
 export default function HomePage() {
   return (
     <main className="flex flex-1 flex-col">
-      <JsonLd data={[websiteSchema(), organizationSchema()]} />
+      <JsonLd data={[websiteSchema(), organizationSchema(), faqPage(homeFaqs)]} />
       {/* Hero */}
       <section className="flex flex-col items-center gap-6 px-4 py-24 text-center">
         <p className="text-sm font-medium text-fd-muted-foreground">{site.tagline}</p>

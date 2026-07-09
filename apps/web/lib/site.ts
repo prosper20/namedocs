@@ -40,7 +40,7 @@ export const homeFaqs: { question: string; answer: string }[] = [
   {
     question: 'What is NameDocs?',
     answer:
-      'NameDocs is a global knowledge graph of names — a searchable encyclopedia of meanings, origins, pronunciations and naming cultures from around the world.',
+      'NameDocs is a global knowledge graph of names - a searchable encyclopedia of meanings, origins, pronunciations and naming cultures from around the world.',
   },
   {
     question: 'How are names organised?',
@@ -51,5 +51,10 @@ export const homeFaqs: { question: string; answer: string }[] = [
     question: 'Can I save names I like?',
     answer:
       'Yes. Create a free account to save names to your collection and revisit them anytime.',
+  },
+  {
+    question: 'Can I add my own name?',
+    answer:
+      'Yes. Create a free account, then click “Add a name” to contribute a name with its meaning, language and origin - it goes live immediately, so the next person searching will find it. If the language isn’t listed yet, you can add that too, and you can post anonymously if you prefer.',
   },
 ];

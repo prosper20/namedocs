@@ -1,7 +1,7 @@
 # NameDocs
 
 **The world's documentation for names.** A database-driven global encyclopedia and knowledge graph of
-names — meanings, origins, pronunciations and naming cultures from around the world.
+names - meanings, origins, pronunciations and naming cultures from around the world.
 
 Built for SEO and long-term scale (hundreds of thousands of pages), with a documentation-style UI, an
 admin dashboard, bulk import, an article CMS, search and structured data.
@@ -15,7 +15,7 @@ pnpm install
 # create apps/web/.env.local (see below), then:
 pnpm run build --filter='./packages/*'   # build the vendored UI packages
 pnpm --filter web db:push                # create tables
-pnpm --filter web db:seed                # create the admin user
+pnpm --filter web db:seed:reference       # admin + full catalog
 pnpm --filter web db:seed:demo           # optional sample names
 pnpm --filter web dev                    # http://localhost:3000
 ```
@@ -61,18 +61,18 @@ Repo-wide: `pnpm run build --filter='./packages/*'` (vendored UI), `pnpm run for
 ## Project layout
 
 ```
-apps/web      NameDocs application (Next.js 16, App Router) — all product code
+apps/web      NameDocs application (Next.js 16, App Router) - all product code
 packages/     vendored, Fumadocs-derived UI engine that powers the UI
 docs/         documentation (see below)
 ```
 
 ## Documentation
 
-- [Getting Started](docs/getting-started.md) — clone → running locally
-- [Environment Variables](docs/environment.md) — every config value
-- [Admin Guide](docs/admin-guide.md) — add names, import CSV/XLSX, write & schedule articles, media
-- [Architecture](docs/architecture.md) — knowledge graph, ISR rendering, auth, search, SEO
-- [Deployment](docs/deployment.md) — ship to Vercel
+- [Getting Started](docs/getting-started.md) - clone → running locally
+- [Environment Variables](docs/environment.md) - every config value
+- [Admin Guide](docs/admin-guide.md) - add names, import CSV/XLSX, write & schedule articles, media
+- [Architecture](docs/architecture.md) - knowledge graph, ISR rendering, auth, search, SEO
+- [Deployment](docs/deployment.md) - ship to Vercel
 
 ## Tech stack
 
@@ -81,4 +81,4 @@ Tailwind CSS · Tiptap (article editor) · a vendored Fumadocs-derived UI librar
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT - see [LICENSE](LICENSE).

@@ -4,6 +4,8 @@ import { getName, getSiblingNames } from '@/lib/queries/name';
 import { createMetadata } from '@/lib/metadata';
 import { EntityShell } from '@/components/entity/entity-shell';
 import { NameView } from '@/components/entity/name/name-view';
+import { Byline } from '@/components/entity/name/byline';
+import { CommentSection } from '@/components/entity/name/comments/comment-section';
 import { SaveButton } from '@/components/names/save-button';
 import { JsonLd } from '@/components/seo/json-ld';
 import { breadcrumbList, definedTerm, faqPage } from '@/lib/jsonld';
@@ -30,7 +32,7 @@ export async function generateMetadata({
   const name = await getName(slug);
   if (!name) return {};
 
-  const title = name.seoTitle ?? `${name.name} — Meaning, Origin & Pronunciation`;
+  const title = name.seoTitle ?? `${name.name} - Meaning, Origin & Pronunciation`;
   const description =
     name.metaDescription ??
     (name.meaning ? `${name.name} means ${name.meaning}.` : `Learn about the name ${name.name}.`);
@@ -65,7 +67,13 @@ export default async function NamePage({ params }: { params: Promise<{ slug: str
   return (
     <EntityShell tree={buildNameTree(name, siblings)} toc={buildNameToc(name)} breadcrumb={crumbs}>
       <JsonLd data={jsonld} />
-      <NameView name={name} actions={<SaveButton nameId={name.id} slug={name.slug} />} />
+      <NameView
+        name={name}
+        actions={<SaveButton nameId={name.id} slug={name.slug} />}
+        byline={<Byline createdBy={name.createdBy} anonymous={name.anonymous} createdAt={name.createdAt} />}
+      >
+        <CommentSection nameId={name.id} slug={name.slug} />
+      </NameView>
     </EntityShell>
   );
 }

@@ -12,7 +12,7 @@ export default async function AdminMediaPage() {
       <h1 className="mb-6 text-2xl font-semibold">Media</h1>
       <MediaUploader />
       <p className="mt-3 text-xs text-fd-muted-foreground">
-        Uploads use Vercel Blob — set <code>BLOB_READ_WRITE_TOKEN</code> to enable. Copy a URL to embed in an article.
+        Uploads use Vercel Blob - set <code>BLOB_READ_WRITE_TOKEN</code> to enable. Copy a URL to embed in an article.
       </p>
 
       <div className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-4">

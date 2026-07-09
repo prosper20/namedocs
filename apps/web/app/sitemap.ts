@@ -9,7 +9,7 @@ const NAMES_PER_CHUNK = 25000;
 const abs = (path: string) => new URL(path, baseUrl).toString();
 
 // Chunk 0 = static + all container entities + articles.
-// Chunks 1..N = names, paginated — scales to hundreds of thousands of pages.
+// Chunks 1..N = names, paginated - scales to hundreds of thousands of pages.
 export async function generateSitemaps() {
   const nameCount = await db.name.count();
   const nameChunks = Math.max(1, Math.ceil(nameCount / NAMES_PER_CHUNK));

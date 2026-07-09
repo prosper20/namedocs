@@ -35,8 +35,10 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# local env files
+# local env files (hold secrets — never commit; .env.example is the template)
+.env
 .env*.local
+.env.production
 
 # vercel
 .vercel

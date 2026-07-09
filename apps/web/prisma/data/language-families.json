@@ -1,0 +1,54 @@
+[
+  {
+    "name": "Niger-Congo",
+    "description": "The largest language family in Africa by number of languages."
+  },
+  {
+    "name": "Afroasiatic",
+    "description": "Spanning North Africa, the Horn of Africa and the Middle East."
+  },
+  {
+    "name": "Nilo-Saharan",
+    "description": "Languages of the Sahel and the Nile valley."
+  },
+  {
+    "name": "Indo-European",
+    "description": "The most widely spoken family, across Europe and South Asia."
+  },
+  {
+    "name": "Sino-Tibetan",
+    "description": "Including Chinese and Tibeto-Burman languages."
+  },
+  {
+    "name": "Austronesian",
+    "description": "Spanning Maritime Southeast Asia and the Pacific."
+  },
+  {
+    "name": "Dravidian",
+    "description": "Predominantly of southern India."
+  },
+  {
+    "name": "Turkic",
+    "description": "From Turkey across Central Asia."
+  },
+  {
+    "name": "Uralic",
+    "description": "Including Finnish and Hungarian."
+  },
+  {
+    "name": "Austroasiatic",
+    "description": "Including Vietnamese and Khmer."
+  },
+  {
+    "name": "Kra-Dai",
+    "description": "Including Thai and Lao."
+  },
+  {
+    "name": "Japonic",
+    "description": "The Japanese languages."
+  },
+  {
+    "name": "Koreanic",
+    "description": "The Korean language."
+  }
+]

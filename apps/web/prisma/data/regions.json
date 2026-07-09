@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Northern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Western Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Middle Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Eastern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Southern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Northern America",
+    "continent": "North America"
+  },
+  {
+    "name": "Central America",
+    "continent": "North America"
+  },
+  {
+    "name": "Caribbean",
+    "continent": "North America"
+  },
+  {
+    "name": "South America",
+    "continent": "South America"
+  },
+  {
+    "name": "Central Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Eastern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "South-Eastern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Southern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Western Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Eastern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Northern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Southern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Western Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Australia and New Zealand",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Melanesia",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Micronesia",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Polynesia",
+    "continent": "Oceania"
+  }
+]

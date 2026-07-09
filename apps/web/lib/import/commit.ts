@@ -82,7 +82,7 @@ export async function commitNameRows(rows: ProcessedRow[]): Promise<CommitResult
       if (row.status === 'update') {
         const existing = await db.name.findUnique({ where: { slug: d.slug }, select: { id: true } });
         if (!existing) {
-          // race / created since preview — treat as insert
+          // race / created since preview - treat as insert
           await createName(scalars, categoryIds, meaningIds);
           inserted++;
         } else {

@@ -6,7 +6,7 @@ restricted to users with the `ADMIN` role.
 ## Signing in
 
 1. Go to `/login` and sign in with your admin email + password (seeded via `db:seed`), or with Google.
-2. The top-right avatar menu shows an **Admin** link when you're an admin. `/admin` is also guarded by middleware — non-admins are redirected away.
+2. The top-right avatar menu shows an **Admin** link when you're an admin. `/admin` is also guarded by middleware - non-admins are redirected away.
 
 To promote another user to admin: have them register at `/register`, then set their `role` to `ADMIN` (via `pnpm --filter web db:studio`, or a SQL update).
 
@@ -15,7 +15,7 @@ To promote another user to admin: have them register at `/register`, then set th
 1. **Admin → Names → Add a name.**
 2. Fill in **Name** (slug auto-generates), **Meaning**, **Origin**, **Pronunciation/IPA**, and tick **Gender(s)**.
 3. Pick **Language** and **Country** from the dropdowns. Region & continent are inferred automatically from the country, so breadcrumbs and "browse by continent" stay correct.
-4. Tick existing **Meaning categories / Categories / Religions**, or type new ones in **"New categories"** (comma-separated) — they're created on save.
+4. Tick existing **Meaning categories / Categories / Religions**, or type new ones in **"New categories"** (comma-separated) - they're created on save.
 5. Optionally expand **History, usage & SEO**.
 6. **Save**, or **Save & add another** to keep going without leaving the form.
 
@@ -57,7 +57,7 @@ Content is stored as editor JSON and rendered to sanitized HTML on save, so publ
 
 ## Media
 
-**Admin → Media.** Upload images (stored in Vercel Blob — requires `BLOB_READ_WRITE_TOKEN`). Copy an image URL and paste it via the editor's **Image** button. Without the token, the rest of the CMS still works; only uploads are disabled.
+**Admin → Media.** Upload images (stored in Vercel Blob - requires `BLOB_READ_WRITE_TOKEN`). Copy an image URL and paste it via the editor's **Image** button. Without the token, the rest of the CMS still works; only uploads are disabled.
 
 ## Saved names (end users)
 

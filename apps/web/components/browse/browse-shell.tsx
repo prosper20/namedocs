@@ -10,7 +10,7 @@ export interface BrowseShellProps {
   children: ReactNode;
 }
 
-/** Layout for index / listing pages (no sidebar) — reuses the marketing nav. */
+/** Layout for index / listing pages (no sidebar) - reuses the marketing nav. */
 export function BrowseShell({ title, description, breadcrumb, children }: BrowseShellProps) {
   return (
     <HomeLayout {...baseOptions()} links={linkItems}>

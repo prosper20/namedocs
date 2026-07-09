@@ -1,5 +1,6 @@
 import { PrismaClient } from '@prisma/client';
 import bcrypt from 'bcryptjs';
+import { seedReference } from './seed-reference.ts';
 
 const db = new PrismaClient();
 
@@ -160,6 +161,16 @@ async function seedGraph() {
 
 async function main() {
   await seedAdmin();
+
+  // World reference catalog (countries, languages, families) - production-safe
+  // and idempotent. Off by default so plain `db:seed` only makes the admin.
+  // Run `pnpm db:seed:reference` (sets SEED_REFERENCE=true) in dev and prod.
+  if (process.env.SEED_REFERENCE === 'true') {
+    await seedReference(db);
+  } else {
+    console.log('Skipping reference data (run `pnpm db:seed:reference` to include it).');
+  }
+
   // Sample knowledge graph (Adeola/Yoruba/etc.) only when explicitly requested,
   // so production seeding never injects demo names. Run `pnpm db:seed:demo`.
   if (process.env.SEED_DEMO === 'true') {

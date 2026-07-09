@@ -1,0 +1,1190 @@
+[
+  {
+    "name": "Algeria",
+    "iso2": "DZ",
+    "region": "Northern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Egypt",
+    "iso2": "EG",
+    "region": "Northern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Libya",
+    "iso2": "LY",
+    "region": "Northern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Morocco",
+    "iso2": "MA",
+    "region": "Northern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Sudan",
+    "iso2": "SD",
+    "region": "Northern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Tunisia",
+    "iso2": "TN",
+    "region": "Northern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Western Sahara",
+    "iso2": "EH",
+    "region": "Northern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Benin",
+    "iso2": "BJ",
+    "region": "Western Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Burkina Faso",
+    "iso2": "BF",
+    "region": "Western Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Cape Verde",
+    "iso2": "CV",
+    "region": "Western Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Côte d'Ivoire",
+    "iso2": "CI",
+    "region": "Western Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Gambia",
+    "iso2": "GM",
+    "region": "Western Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Ghana",
+    "iso2": "GH",
+    "region": "Western Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Guinea",
+    "iso2": "GN",
+    "region": "Western Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Guinea-Bissau",
+    "iso2": "GW",
+    "region": "Western Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Liberia",
+    "iso2": "LR",
+    "region": "Western Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Mali",
+    "iso2": "ML",
+    "region": "Western Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Mauritania",
+    "iso2": "MR",
+    "region": "Western Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Niger",
+    "iso2": "NE",
+    "region": "Western Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Nigeria",
+    "iso2": "NG",
+    "region": "Western Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Senegal",
+    "iso2": "SN",
+    "region": "Western Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Sierra Leone",
+    "iso2": "SL",
+    "region": "Western Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Togo",
+    "iso2": "TG",
+    "region": "Western Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Angola",
+    "iso2": "AO",
+    "region": "Middle Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Cameroon",
+    "iso2": "CM",
+    "region": "Middle Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Central African Republic",
+    "iso2": "CF",
+    "region": "Middle Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Chad",
+    "iso2": "TD",
+    "region": "Middle Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Republic of the Congo",
+    "iso2": "CG",
+    "region": "Middle Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "DR Congo",
+    "iso2": "CD",
+    "region": "Middle Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Equatorial Guinea",
+    "iso2": "GQ",
+    "region": "Middle Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Gabon",
+    "iso2": "GA",
+    "region": "Middle Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "São Tomé and Príncipe",
+    "iso2": "ST",
+    "region": "Middle Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Burundi",
+    "iso2": "BI",
+    "region": "Eastern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Comoros",
+    "iso2": "KM",
+    "region": "Eastern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Djibouti",
+    "iso2": "DJ",
+    "region": "Eastern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Eritrea",
+    "iso2": "ER",
+    "region": "Eastern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Ethiopia",
+    "iso2": "ET",
+    "region": "Eastern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Kenya",
+    "iso2": "KE",
+    "region": "Eastern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Madagascar",
+    "iso2": "MG",
+    "region": "Eastern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Malawi",
+    "iso2": "MW",
+    "region": "Eastern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Mauritius",
+    "iso2": "MU",
+    "region": "Eastern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Mozambique",
+    "iso2": "MZ",
+    "region": "Eastern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Rwanda",
+    "iso2": "RW",
+    "region": "Eastern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Seychelles",
+    "iso2": "SC",
+    "region": "Eastern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Somalia",
+    "iso2": "SO",
+    "region": "Eastern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "South Sudan",
+    "iso2": "SS",
+    "region": "Eastern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Tanzania",
+    "iso2": "TZ",
+    "region": "Eastern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Uganda",
+    "iso2": "UG",
+    "region": "Eastern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Zambia",
+    "iso2": "ZM",
+    "region": "Eastern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Zimbabwe",
+    "iso2": "ZW",
+    "region": "Eastern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Botswana",
+    "iso2": "BW",
+    "region": "Southern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Eswatini",
+    "iso2": "SZ",
+    "region": "Southern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Lesotho",
+    "iso2": "LS",
+    "region": "Southern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Namibia",
+    "iso2": "NA",
+    "region": "Southern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "South Africa",
+    "iso2": "ZA",
+    "region": "Southern Africa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Canada",
+    "iso2": "CA",
+    "region": "Northern America",
+    "continent": "North America"
+  },
+  {
+    "name": "United States",
+    "iso2": "US",
+    "region": "Northern America",
+    "continent": "North America"
+  },
+  {
+    "name": "Belize",
+    "iso2": "BZ",
+    "region": "Central America",
+    "continent": "North America"
+  },
+  {
+    "name": "Costa Rica",
+    "iso2": "CR",
+    "region": "Central America",
+    "continent": "North America"
+  },
+  {
+    "name": "El Salvador",
+    "iso2": "SV",
+    "region": "Central America",
+    "continent": "North America"
+  },
+  {
+    "name": "Guatemala",
+    "iso2": "GT",
+    "region": "Central America",
+    "continent": "North America"
+  },
+  {
+    "name": "Honduras",
+    "iso2": "HN",
+    "region": "Central America",
+    "continent": "North America"
+  },
+  {
+    "name": "Mexico",
+    "iso2": "MX",
+    "region": "Central America",
+    "continent": "North America"
+  },
+  {
+    "name": "Nicaragua",
+    "iso2": "NI",
+    "region": "Central America",
+    "continent": "North America"
+  },
+  {
+    "name": "Panama",
+    "iso2": "PA",
+    "region": "Central America",
+    "continent": "North America"
+  },
+  {
+    "name": "Antigua and Barbuda",
+    "iso2": "AG",
+    "region": "Caribbean",
+    "continent": "North America"
+  },
+  {
+    "name": "Bahamas",
+    "iso2": "BS",
+    "region": "Caribbean",
+    "continent": "North America"
+  },
+  {
+    "name": "Barbados",
+    "iso2": "BB",
+    "region": "Caribbean",
+    "continent": "North America"
+  },
+  {
+    "name": "Cuba",
+    "iso2": "CU",
+    "region": "Caribbean",
+    "continent": "North America"
+  },
+  {
+    "name": "Dominica",
+    "iso2": "DM",
+    "region": "Caribbean",
+    "continent": "North America"
+  },
+  {
+    "name": "Dominican Republic",
+    "iso2": "DO",
+    "region": "Caribbean",
+    "continent": "North America"
+  },
+  {
+    "name": "Grenada",
+    "iso2": "GD",
+    "region": "Caribbean",
+    "continent": "North America"
+  },
+  {
+    "name": "Haiti",
+    "iso2": "HT",
+    "region": "Caribbean",
+    "continent": "North America"
+  },
+  {
+    "name": "Jamaica",
+    "iso2": "JM",
+    "region": "Caribbean",
+    "continent": "North America"
+  },
+  {
+    "name": "Saint Kitts and Nevis",
+    "iso2": "KN",
+    "region": "Caribbean",
+    "continent": "North America"
+  },
+  {
+    "name": "Saint Lucia",
+    "iso2": "LC",
+    "region": "Caribbean",
+    "continent": "North America"
+  },
+  {
+    "name": "Saint Vincent and the Grenadines",
+    "iso2": "VC",
+    "region": "Caribbean",
+    "continent": "North America"
+  },
+  {
+    "name": "Trinidad and Tobago",
+    "iso2": "TT",
+    "region": "Caribbean",
+    "continent": "North America"
+  },
+  {
+    "name": "Argentina",
+    "iso2": "AR",
+    "region": "South America",
+    "continent": "South America"
+  },
+  {
+    "name": "Bolivia",
+    "iso2": "BO",
+    "region": "South America",
+    "continent": "South America"
+  },
+  {
+    "name": "Brazil",
+    "iso2": "BR",
+    "region": "South America",
+    "continent": "South America"
+  },
+  {
+    "name": "Chile",
+    "iso2": "CL",
+    "region": "South America",
+    "continent": "South America"
+  },
+  {
+    "name": "Colombia",
+    "iso2": "CO",
+    "region": "South America",
+    "continent": "South America"
+  },
+  {
+    "name": "Ecuador",
+    "iso2": "EC",
+    "region": "South America",
+    "continent": "South America"
+  },
+  {
+    "name": "Guyana",
+    "iso2": "GY",
+    "region": "South America",
+    "continent": "South America"
+  },
+  {
+    "name": "Paraguay",
+    "iso2": "PY",
+    "region": "South America",
+    "continent": "South America"
+  },
+  {
+    "name": "Peru",
+    "iso2": "PE",
+    "region": "South America",
+    "continent": "South America"
+  },
+  {
+    "name": "Suriname",
+    "iso2": "SR",
+    "region": "South America",
+    "continent": "South America"
+  },
+  {
+    "name": "Uruguay",
+    "iso2": "UY",
+    "region": "South America",
+    "continent": "South America"
+  },
+  {
+    "name": "Venezuela",
+    "iso2": "VE",
+    "region": "South America",
+    "continent": "South America"
+  },
+  {
+    "name": "Kazakhstan",
+    "iso2": "KZ",
+    "region": "Central Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Kyrgyzstan",
+    "iso2": "KG",
+    "region": "Central Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Tajikistan",
+    "iso2": "TJ",
+    "region": "Central Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Turkmenistan",
+    "iso2": "TM",
+    "region": "Central Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Uzbekistan",
+    "iso2": "UZ",
+    "region": "Central Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "China",
+    "iso2": "CN",
+    "region": "Eastern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Japan",
+    "iso2": "JP",
+    "region": "Eastern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Mongolia",
+    "iso2": "MN",
+    "region": "Eastern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "North Korea",
+    "iso2": "KP",
+    "region": "Eastern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "South Korea",
+    "iso2": "KR",
+    "region": "Eastern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Taiwan",
+    "iso2": "TW",
+    "region": "Eastern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Brunei",
+    "iso2": "BN",
+    "region": "South-Eastern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Cambodia",
+    "iso2": "KH",
+    "region": "South-Eastern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Indonesia",
+    "iso2": "ID",
+    "region": "South-Eastern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Laos",
+    "iso2": "LA",
+    "region": "South-Eastern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Malaysia",
+    "iso2": "MY",
+    "region": "South-Eastern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Myanmar",
+    "iso2": "MM",
+    "region": "South-Eastern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Philippines",
+    "iso2": "PH",
+    "region": "South-Eastern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Singapore",
+    "iso2": "SG",
+    "region": "South-Eastern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Thailand",
+    "iso2": "TH",
+    "region": "South-Eastern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Timor-Leste",
+    "iso2": "TL",
+    "region": "South-Eastern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Vietnam",
+    "iso2": "VN",
+    "region": "South-Eastern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Afghanistan",
+    "iso2": "AF",
+    "region": "Southern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Bangladesh",
+    "iso2": "BD",
+    "region": "Southern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Bhutan",
+    "iso2": "BT",
+    "region": "Southern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "India",
+    "iso2": "IN",
+    "region": "Southern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Iran",
+    "iso2": "IR",
+    "region": "Southern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Maldives",
+    "iso2": "MV",
+    "region": "Southern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Nepal",
+    "iso2": "NP",
+    "region": "Southern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Pakistan",
+    "iso2": "PK",
+    "region": "Southern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Sri Lanka",
+    "iso2": "LK",
+    "region": "Southern Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Armenia",
+    "iso2": "AM",
+    "region": "Western Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Azerbaijan",
+    "iso2": "AZ",
+    "region": "Western Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Bahrain",
+    "iso2": "BH",
+    "region": "Western Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Cyprus",
+    "iso2": "CY",
+    "region": "Western Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Georgia",
+    "iso2": "GE",
+    "region": "Western Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Iraq",
+    "iso2": "IQ",
+    "region": "Western Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Israel",
+    "iso2": "IL",
+    "region": "Western Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Jordan",
+    "iso2": "JO",
+    "region": "Western Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Kuwait",
+    "iso2": "KW",
+    "region": "Western Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Lebanon",
+    "iso2": "LB",
+    "region": "Western Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Oman",
+    "iso2": "OM",
+    "region": "Western Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Palestine",
+    "iso2": "PS",
+    "region": "Western Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Qatar",
+    "iso2": "QA",
+    "region": "Western Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Saudi Arabia",
+    "iso2": "SA",
+    "region": "Western Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Syria",
+    "iso2": "SY",
+    "region": "Western Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Turkey",
+    "iso2": "TR",
+    "region": "Western Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "United Arab Emirates",
+    "iso2": "AE",
+    "region": "Western Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Yemen",
+    "iso2": "YE",
+    "region": "Western Asia",
+    "continent": "Asia"
+  },
+  {
+    "name": "Belarus",
+    "iso2": "BY",
+    "region": "Eastern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Bulgaria",
+    "iso2": "BG",
+    "region": "Eastern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Czechia",
+    "iso2": "CZ",
+    "region": "Eastern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Hungary",
+    "iso2": "HU",
+    "region": "Eastern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Moldova",
+    "iso2": "MD",
+    "region": "Eastern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Poland",
+    "iso2": "PL",
+    "region": "Eastern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Romania",
+    "iso2": "RO",
+    "region": "Eastern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Russia",
+    "iso2": "RU",
+    "region": "Eastern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Slovakia",
+    "iso2": "SK",
+    "region": "Eastern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Ukraine",
+    "iso2": "UA",
+    "region": "Eastern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Denmark",
+    "iso2": "DK",
+    "region": "Northern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Estonia",
+    "iso2": "EE",
+    "region": "Northern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Finland",
+    "iso2": "FI",
+    "region": "Northern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Iceland",
+    "iso2": "IS",
+    "region": "Northern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Ireland",
+    "iso2": "IE",
+    "region": "Northern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Latvia",
+    "iso2": "LV",
+    "region": "Northern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Lithuania",
+    "iso2": "LT",
+    "region": "Northern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Norway",
+    "iso2": "NO",
+    "region": "Northern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Sweden",
+    "iso2": "SE",
+    "region": "Northern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "United Kingdom",
+    "iso2": "GB",
+    "region": "Northern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Albania",
+    "iso2": "AL",
+    "region": "Southern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Andorra",
+    "iso2": "AD",
+    "region": "Southern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Bosnia and Herzegovina",
+    "iso2": "BA",
+    "region": "Southern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Croatia",
+    "iso2": "HR",
+    "region": "Southern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Greece",
+    "iso2": "GR",
+    "region": "Southern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Italy",
+    "iso2": "IT",
+    "region": "Southern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Kosovo",
+    "iso2": "XK",
+    "region": "Southern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Malta",
+    "iso2": "MT",
+    "region": "Southern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Montenegro",
+    "iso2": "ME",
+    "region": "Southern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "North Macedonia",
+    "iso2": "MK",
+    "region": "Southern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Portugal",
+    "iso2": "PT",
+    "region": "Southern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "San Marino",
+    "iso2": "SM",
+    "region": "Southern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Serbia",
+    "iso2": "RS",
+    "region": "Southern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Slovenia",
+    "iso2": "SI",
+    "region": "Southern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Spain",
+    "iso2": "ES",
+    "region": "Southern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Vatican City",
+    "iso2": "VA",
+    "region": "Southern Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Austria",
+    "iso2": "AT",
+    "region": "Western Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Belgium",
+    "iso2": "BE",
+    "region": "Western Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "France",
+    "iso2": "FR",
+    "region": "Western Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Germany",
+    "iso2": "DE",
+    "region": "Western Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Liechtenstein",
+    "iso2": "LI",
+    "region": "Western Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Luxembourg",
+    "iso2": "LU",
+    "region": "Western Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Monaco",
+    "iso2": "MC",
+    "region": "Western Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Netherlands",
+    "iso2": "NL",
+    "region": "Western Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Switzerland",
+    "iso2": "CH",
+    "region": "Western Europe",
+    "continent": "Europe"
+  },
+  {
+    "name": "Australia",
+    "iso2": "AU",
+    "region": "Australia and New Zealand",
+    "continent": "Oceania"
+  },
+  {
+    "name": "New Zealand",
+    "iso2": "NZ",
+    "region": "Australia and New Zealand",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Fiji",
+    "iso2": "FJ",
+    "region": "Melanesia",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Papua New Guinea",
+    "iso2": "PG",
+    "region": "Melanesia",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Solomon Islands",
+    "iso2": "SB",
+    "region": "Melanesia",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Vanuatu",
+    "iso2": "VU",
+    "region": "Melanesia",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Kiribati",
+    "iso2": "KI",
+    "region": "Micronesia",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Marshall Islands",
+    "iso2": "MH",
+    "region": "Micronesia",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Micronesia",
+    "iso2": "FM",
+    "region": "Micronesia",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Nauru",
+    "iso2": "NR",
+    "region": "Micronesia",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Palau",
+    "iso2": "PW",
+    "region": "Micronesia",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Samoa",
+    "iso2": "WS",
+    "region": "Polynesia",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Tonga",
+    "iso2": "TO",
+    "region": "Polynesia",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Tuvalu",
+    "iso2": "TV",
+    "region": "Polynesia",
+    "continent": "Oceania"
+  }
+]

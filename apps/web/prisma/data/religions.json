@@ -1,0 +1,17 @@
+[
+  { "name": "Christianity", "description": "Names used within Christian traditions worldwide." },
+  { "name": "Islam", "description": "Names used within Muslim communities worldwide." },
+  { "name": "Judaism", "description": "Hebrew and Jewish names and naming traditions." },
+  { "name": "Hinduism", "description": "Names rooted in Hindu tradition and Sanskrit." },
+  { "name": "Buddhism", "description": "Names associated with Buddhist tradition." },
+  { "name": "Sikhism", "description": "Names used within the Sikh community." },
+  { "name": "Yoruba Religion", "description": "Names from the Yoruba religion of the Òrìṣà and Ifá tradition." },
+  { "name": "Traditional African Religion", "description": "Names from indigenous African belief systems." },
+  { "name": "Baháʼí Faith", "description": "Names used within the Baháʼí Faith." },
+  { "name": "Jainism", "description": "Names associated with the Jain tradition." },
+  { "name": "Shinto", "description": "Names connected to the Japanese Shinto tradition." },
+  { "name": "Taoism", "description": "Names associated with Taoist tradition." },
+  { "name": "Zoroastrianism", "description": "Names from the Zoroastrian tradition." },
+  { "name": "Rastafari", "description": "Names associated with the Rastafari movement." },
+  { "name": "Secular / Non-religious", "description": "Names with no particular religious association." }
+]
