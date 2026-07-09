@@ -15,7 +15,13 @@
     "db:migrate": "dotenv -e .env.local -e .env -- prisma migrate dev",
     "db:seed": "dotenv -e .env.local -e .env -- prisma db seed",
     "db:seed:demo": "SEED_DEMO=true pnpm db:seed",
-    "db:studio": "dotenv -e .env.local -e .env -- prisma studio"
+    "db:seed:reference": "SEED_REFERENCE=true pnpm db:seed",
+    "db:studio": "dotenv -e .env.local -e .env -- prisma studio",
+    "dev:local": "dotenv -e .env -- next dev",
+    "db:push:local": "dotenv -e .env -- prisma db push",
+    "db:seed:local": "dotenv -e .env -- prisma db seed",
+    "db:seed:reference:local": "SEED_REFERENCE=true pnpm db:seed:local",
+    "db:studio:local": "dotenv -e .env -- prisma studio"
   },
   "prisma": {
     "seed": "node --experimental-strip-types prisma/seed.ts"
@@ -48,6 +54,7 @@
     "next-themes": "^0.4.6",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
+    "sonner": "^1.7.4",
     "tailwind-merge": "^3.6.0",
     "xlsx": "^0.18.5",
     "zod": "^4.4.3"

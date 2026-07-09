@@ -13,7 +13,7 @@ import { ADSENSE_CLIENT } from '@/lib/ads-config';
 export const metadata = createMetadata({
   title: {
     template: '%s | NameDocs',
-    default: 'NameDocs — The world’s documentation for names',
+    default: 'NameDocs - The world’s documentation for names',
   },
   description:
     'Discover names, meanings, origins, pronunciations and cultures from around the world.',

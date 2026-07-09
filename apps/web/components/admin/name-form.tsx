@@ -115,7 +115,7 @@ export function NameForm({
         <CheckboxGroup label="Religions" name="religionIds" options={options.religions} initial={initial?.religionIds} />
       </div>
 
-      <Field label="New categories (comma separated — created on save)">
+      <Field label="New categories (comma separated - created on save)">
         <input name="newCategories" placeholder="e.g. Royal Names, Short Names" className={inputCls} />
       </Field>
 
@@ -172,7 +172,7 @@ function Field({ label, required, children }: { label: string; required?: boolea
 function Select({ name, options, initial }: { name: string; options: Option[]; initial?: string | null }) {
   return (
     <select name={name} defaultValue={initial ?? ''} className={inputCls}>
-      <option value="">— none —</option>
+      <option value="">- none -</option>
       {options.map((o) => (
         <option key={o.id} value={o.id}>
           {o.name}

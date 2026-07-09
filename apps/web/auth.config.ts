@@ -19,7 +19,7 @@ export const authConfig = {
     }),
   ],
   callbacks: {
-    // Used by middleware (matcher scoped to /admin) — JWT claims only, no DB.
+    // Used by middleware (matcher scoped to /admin) - JWT claims only, no DB.
     authorized({ auth, request: { nextUrl } }) {
       const isAdminRoute = nextUrl.pathname.startsWith('/admin');
       if (!isAdminRoute) return true;

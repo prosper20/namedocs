@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Africa",
+    "description": "The African continent - the most linguistically diverse in the world."
+  },
+  {
+    "name": "Asia",
+    "description": "The largest and most populous continent."
+  },
+  {
+    "name": "Europe",
+    "description": "The European continent."
+  },
+  {
+    "name": "North America",
+    "description": "Canada, the United States, Central America and the Caribbean."
+  },
+  {
+    "name": "South America",
+    "description": "The South American continent."
+  },
+  {
+    "name": "Oceania",
+    "description": "Australia, New Zealand and the Pacific islands."
+  }
+]

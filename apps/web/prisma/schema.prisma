@@ -1,4 +1,4 @@
-// NameDocs database schema — a knowledge graph of names.
+// NameDocs database schema - a knowledge graph of names.
 
 generator client {
   provider = "prisma-client-js"
@@ -29,6 +29,10 @@ model User {
   accounts      Account[]
   sessions      Session[]
   savedNames    SavedName[]
+  namesCreated     Name[]        @relation("NamesCreated")
+  languagesCreated Language[]    @relation("LanguagesCreated")
+  comments         Comment[]
+  commentVotes     CommentVote[]
   createdAt     DateTime    @default(now())
   updatedAt     DateTime    @updatedAt
 }
@@ -144,10 +148,14 @@ model Language {
   family      LanguageFamily?   @relation(fields: [familyId], references: [id])
   countries   CountryLanguage[]
   names       Name[]
+  createdById String?
+  createdBy   User?             @relation("LanguagesCreated", fields: [createdById], references: [id], onDelete: SetNull)
+  anonymous   Boolean           @default(false)
   createdAt   DateTime          @default(now())
   updatedAt   DateTime          @updatedAt
 
   @@index([familyId])
+  @@index([createdById])
 }
 
 model CountryLanguage {
@@ -214,6 +222,10 @@ model Name {
   id            String   @id @default(cuid())
   slug          String   @unique
   name          String
+  // Accent-preserving, case-folded spelling used for race-proof duplicate
+  // detection (unique). Two spellings that differ only by case collide;
+  // spellings that differ by accents do not (e.g. "José" != "Jose").
+  nameNormalized String? @unique
   meaning       String?  @db.Text
   origin        String?
   pronunciation String?
@@ -240,10 +252,16 @@ model Name {
   famousPeople      FamousPerson[]
   faqs              Faq[]
   savedBy           SavedName[]
+  comments          Comment[]
 
   // Self-relations (variants / nicknames / related / similar)
   relationsFrom NameRelation[] @relation("RelationFrom")
   relationsTo   NameRelation[] @relation("RelationTo")
+
+  // Contribution attribution - who added this name (self-grown content).
+  createdById String?
+  createdBy   User?   @relation("NamesCreated", fields: [createdById], references: [id], onDelete: SetNull)
+  anonymous   Boolean @default(false)
 
   // SEO
   seoTitle        String?
@@ -257,6 +275,7 @@ model Name {
   @@index([regionId])
   @@index([continentId])
   @@index([createdAt])
+  @@index([createdById])
   @@index([name])
 }
 
@@ -345,7 +364,7 @@ model Faq {
 }
 
 // ---------------------------------------------------------------------------
-// Articles (CMS — expanded in Phase 8)
+// Articles (CMS - expanded in Phase 8)
 // ---------------------------------------------------------------------------
 
 enum ArticleStatus {
@@ -442,4 +461,42 @@ model SavedName {
 
   @@id([userId, nameId])
   @@index([nameId])
+}
+
+// ---------------------------------------------------------------------------
+// Community discussion (comments + voting)
+// ---------------------------------------------------------------------------
+
+model Comment {
+  id        String        @id @default(cuid())
+  nameId    String
+  userId    String
+  body      String        @db.Text
+  anonymous Boolean       @default(false)
+  // Single-level threading: top-level comments have parentId = null; replies
+  // point at a top-level comment (replies-of-replies are rejected in code).
+  parentId  String?
+  parent    Comment?      @relation("CommentReplies", fields: [parentId], references: [id], onDelete: Cascade)
+  replies   Comment[]     @relation("CommentReplies")
+  name      Name          @relation(fields: [nameId], references: [id], onDelete: Cascade)
+  user      User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  votes     CommentVote[]
+  createdAt DateTime      @default(now())
+  editedAt  DateTime?
+
+  @@index([nameId])
+  @@index([userId])
+  @@index([parentId])
+}
+
+model CommentVote {
+  userId    String
+  commentId String
+  value     Int // +1 (upvote) or -1 (downvote)
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  comment   Comment  @relation(fields: [commentId], references: [id], onDelete: Cascade)
+
+  @@id([userId, commentId])
+  @@index([commentId])
 }

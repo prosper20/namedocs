@@ -17,6 +17,7 @@ export const getName = cache(async (slug: string) => {
       references: true,
       faqs: true,
       articles: { include: { article: true } },
+      createdBy: { select: { id: true, name: true, image: true } },
     },
   });
 });

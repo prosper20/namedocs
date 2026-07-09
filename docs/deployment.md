@@ -18,7 +18,7 @@ pnpm --filter web db:seed        # creates the admin user
 
 - **Root directory:** `apps/web`.
 - **Node version:** 24.x (set in Project Settings → Node.js Version, or add `"engines": { "node": ">=24" }`).
-- **Build command / install:** the defaults work — the app's `build` script runs `prisma generate && next build`, and the monorepo's workspace install builds the vendored `packages/*` via Turborepo.
+- **Build command / install:** the defaults work - the app's `build` script runs `prisma generate && next build`, and the monorepo's workspace install builds the vendored `packages/*` via Turborepo.
 - **Framework preset:** Next.js.
 
 ## 3. Environment variables
@@ -51,5 +51,5 @@ slots render only when `NEXT_PUBLIC_ADSENSE_CLIENT` **and** the matching slot ID
 ## Notes on caching / scale
 
 Name and entity pages use on-demand ISR (`revalidate` + `dynamicParams`), so the first request to a new
-page renders and caches it — no full rebuild is needed when content is added. Sitemaps are chunked via
+page renders and caches it - no full rebuild is needed when content is added. Sitemaps are chunked via
 `generateSitemaps` to handle very large name counts.

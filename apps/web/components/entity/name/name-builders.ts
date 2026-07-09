@@ -72,5 +72,6 @@ export function buildNameToc(name: NameWithGraph): TOCItemType[] {
   if (name.famousPeople.length > 0) add('Famous people', 'famous-people');
   if (name.faqs.length > 0) add('FAQ', 'faq');
   if (name.references.length > 0) add('References', 'references');
+  add('Discussion', 'comments');
   return toc;
 }

@@ -8,9 +8,9 @@ while keeping a polished documentation-style UI.
 ```
 apps/web        # the NameDocs Next.js 16 application (all product code)
 packages/       # vendored, Fumadocs-derived UI engine (the look & feel)
-  core          # fumadocs-core   — layout primitives, search client, page-tree types
-  radix-ui      # fumadocs-ui     — DocsLayout, HomeLayout, components, theming
-  tailwind      # @fumadocs/tailwind — Tailwind preset / typography
+  core          # fumadocs-core   - layout primitives, search client, page-tree types
+  radix-ui      # fumadocs-ui     - DocsLayout, HomeLayout, components, theming
+  tailwind      # @fumadocs/tailwind - Tailwind preset / typography
   shared        # build helper for the UI package
   tsconfig      # shared TS config
 ```
@@ -19,13 +19,13 @@ packages/       # vendored, Fumadocs-derived UI engine (the look & feel)
 and uses its `fd-` CSS variable theme. We rebranded everything user-facing to NameDocs but kept the
 library's internal identity to avoid a risky, zero-value rename.
 
-## Data model — a knowledge graph
+## Data model - a knowledge graph
 
 `apps/web/prisma/schema.prisma`. `Name` is the hub entity, connected to:
 
 - **Geography:** Continent → Region → Country (and `Country ↔ Language`).
 - **Language:** Language → LanguageFamily.
-- **Categorization:** MeaningCategory, Category (self-nesting), Religion — all many-to-many with Name.
+- **Categorization:** MeaningCategory, Category (self-nesting), Religion - all many-to-many with Name.
 - **Relations:** self-relations typed VARIANT / NICKNAME / RELATED / SIMILAR.
 - **Content:** Articles (↔ Name), FamousPeople, References, FAQs.
 - **Users:** NextAuth tables + SavedName (favorites).
@@ -36,7 +36,7 @@ are derived automatically when a name is created/edited/imported (from the chose
 
 ## Rendering at scale
 
-The vendored `loader()`/page-tree builds an entire tree in memory — unusable for 100k+ pages. Instead:
+The vendored `loader()`/page-tree builds an entire tree in memory - unusable for 100k+ pages. Instead:
 
 - Each entity route (`app/names/[slug]`, `app/languages/[slug]`, …) sets `generateStaticParams() => []`,
   `dynamicParams = true`, and `revalidate` → **on-demand ISR**: a page renders on first request and is
@@ -50,9 +50,9 @@ The vendored `loader()`/page-tree builds an entire tree in memory — unusable f
 
 NextAuth v5 with the required edge/Node split:
 
-- `apps/web/auth.config.ts` — edge-safe (providers + `authorized` callback); used by `proxy.ts`.
-- `apps/web/auth.ts` — Node runtime: Prisma adapter, Credentials provider, bcrypt.
-- `apps/web/proxy.ts` — Next 16's renamed middleware; gates `/admin` to `ADMIN` role.
+- `apps/web/auth.config.ts` - edge-safe (providers + `authorized` callback); used by `proxy.ts`.
+- `apps/web/auth.ts` - Node runtime: Prisma adapter, Credentials provider, bcrypt.
+- `apps/web/proxy.ts` - Next 16's renamed middleware; gates `/admin` to `ADMIN` role.
 
 ## Search
 
@@ -63,7 +63,7 @@ Postgres full-text/trigram search later without touching the UI.
 
 ## SEO
 
-- `app/sitemap.ts` uses `generateSitemaps` to emit chunked sitemaps (names paginated) — scales past the
+- `app/sitemap.ts` uses `generateSitemaps` to emit chunked sitemaps (names paginated) - scales past the
   50k-URL limit. (Next 16 passes the sitemap `id` as a Promise; the code awaits it.)
 - `app/robots.ts` points at the sitemap and disallows `/admin` + `/api`.
 - JSON-LD (`lib/jsonld.ts` + `components/seo/json-ld.tsx`): `DefinedTerm` + `BreadcrumbList` + `FAQPage`

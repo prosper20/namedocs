@@ -49,6 +49,18 @@ export default async function NamesIndexPage({
       description={`${total.toLocaleString()} names documented${activeLetter ? ` starting with ${activeLetter}` : ''}.`}
       breadcrumb={[{ label: 'Home', href: '/' }, { label: 'Names' }]}
     >
+      <div className="mb-6 flex items-center justify-between gap-3 rounded-lg border bg-fd-card p-3">
+        <p className="text-sm text-fd-muted-foreground">
+          Can’t find a name? Add it - the next person searching will find it.
+        </p>
+        <Link
+          href="/names/new"
+          className="shrink-0 rounded-md bg-fd-primary px-3 py-1.5 text-sm font-medium text-fd-primary-foreground hover:bg-fd-primary/90"
+        >
+          Add a name
+        </Link>
+      </div>
+
       {/* A–Z filter */}
       <div className="mb-8 flex flex-wrap gap-1.5">
         <Link

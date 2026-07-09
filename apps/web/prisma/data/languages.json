@@ -1,0 +1,920 @@
+[
+  {
+    "name": "English",
+    "family": "Indo-European",
+    "countries": [
+      "GB",
+      "US",
+      "NG",
+      "CA",
+      "AU"
+    ]
+  },
+  {
+    "name": "Mandarin Chinese",
+    "family": "Sino-Tibetan",
+    "countries": [
+      "CN",
+      "TW",
+      "SG"
+    ]
+  },
+  {
+    "name": "Hindi",
+    "family": "Indo-European",
+    "countries": [
+      "IN"
+    ]
+  },
+  {
+    "name": "Spanish",
+    "family": "Indo-European",
+    "countries": [
+      "ES",
+      "MX",
+      "AR",
+      "CO"
+    ]
+  },
+  {
+    "name": "French",
+    "family": "Indo-European",
+    "countries": [
+      "FR",
+      "CA",
+      "CD",
+      "CI"
+    ]
+  },
+  {
+    "name": "Standard Arabic",
+    "family": "Afroasiatic",
+    "countries": [
+      "SA",
+      "EG",
+      "IQ",
+      "MA",
+      "SD"
+    ]
+  },
+  {
+    "name": "Bengali",
+    "family": "Indo-European",
+    "countries": [
+      "BD",
+      "IN"
+    ]
+  },
+  {
+    "name": "Portuguese",
+    "family": "Indo-European",
+    "countries": [
+      "PT",
+      "BR",
+      "AO",
+      "MZ"
+    ]
+  },
+  {
+    "name": "Russian",
+    "family": "Indo-European",
+    "countries": [
+      "RU",
+      "BY",
+      "KZ"
+    ]
+  },
+  {
+    "name": "Urdu",
+    "family": "Indo-European",
+    "countries": [
+      "PK",
+      "IN"
+    ]
+  },
+  {
+    "name": "German",
+    "family": "Indo-European",
+    "countries": [
+      "DE",
+      "AT",
+      "CH"
+    ]
+  },
+  {
+    "name": "Japanese",
+    "family": "Japonic",
+    "countries": [
+      "JP"
+    ]
+  },
+  {
+    "name": "Korean",
+    "family": "Koreanic",
+    "countries": [
+      "KR",
+      "KP"
+    ]
+  },
+  {
+    "name": "Turkish",
+    "family": "Turkic",
+    "countries": [
+      "TR",
+      "CY"
+    ]
+  },
+  {
+    "name": "Vietnamese",
+    "family": "Austroasiatic",
+    "countries": [
+      "VN"
+    ]
+  },
+  {
+    "name": "Italian",
+    "family": "Indo-European",
+    "countries": [
+      "IT",
+      "SM",
+      "VA"
+    ]
+  },
+  {
+    "name": "Persian",
+    "family": "Indo-European",
+    "countries": [
+      "IR",
+      "AF"
+    ]
+  },
+  {
+    "name": "Swahili",
+    "family": "Niger-Congo",
+    "countries": [
+      "KE",
+      "TZ",
+      "UG",
+      "CD"
+    ]
+  },
+  {
+    "name": "Tamil",
+    "family": "Dravidian",
+    "countries": [
+      "IN",
+      "LK",
+      "SG"
+    ]
+  },
+  {
+    "name": "Telugu",
+    "family": "Dravidian",
+    "countries": [
+      "IN"
+    ]
+  },
+  {
+    "name": "Kannada",
+    "family": "Dravidian",
+    "countries": [
+      "IN"
+    ]
+  },
+  {
+    "name": "Malayalam",
+    "family": "Dravidian",
+    "countries": [
+      "IN"
+    ]
+  },
+  {
+    "name": "Punjabi",
+    "family": "Indo-European",
+    "countries": [
+      "PK",
+      "IN"
+    ]
+  },
+  {
+    "name": "Javanese",
+    "family": "Austronesian",
+    "countries": [
+      "ID"
+    ]
+  },
+  {
+    "name": "Indonesian",
+    "family": "Austronesian",
+    "countries": [
+      "ID"
+    ]
+  },
+  {
+    "name": "Malay",
+    "family": "Austronesian",
+    "countries": [
+      "MY",
+      "BN",
+      "SG"
+    ]
+  },
+  {
+    "name": "Thai",
+    "family": "Kra-Dai",
+    "countries": [
+      "TH"
+    ]
+  },
+  {
+    "name": "Lao",
+    "family": "Kra-Dai",
+    "countries": [
+      "LA"
+    ]
+  },
+  {
+    "name": "Amharic",
+    "family": "Afroasiatic",
+    "countries": [
+      "ET"
+    ]
+  },
+  {
+    "name": "Dutch",
+    "family": "Indo-European",
+    "countries": [
+      "NL",
+      "BE",
+      "SR"
+    ]
+  },
+  {
+    "name": "Polish",
+    "family": "Indo-European",
+    "countries": [
+      "PL"
+    ]
+  },
+  {
+    "name": "Ukrainian",
+    "family": "Indo-European",
+    "countries": [
+      "UA"
+    ]
+  },
+  {
+    "name": "Romanian",
+    "family": "Indo-European",
+    "countries": [
+      "RO",
+      "MD"
+    ]
+  },
+  {
+    "name": "Greek",
+    "family": "Indo-European",
+    "countries": [
+      "GR",
+      "CY"
+    ]
+  },
+  {
+    "name": "Hebrew",
+    "family": "Afroasiatic",
+    "countries": [
+      "IL"
+    ]
+  },
+  {
+    "name": "Hungarian",
+    "family": "Uralic",
+    "countries": [
+      "HU"
+    ]
+  },
+  {
+    "name": "Finnish",
+    "family": "Uralic",
+    "countries": [
+      "FI"
+    ]
+  },
+  {
+    "name": "Zulu",
+    "family": "Niger-Congo",
+    "countries": [
+      "ZA"
+    ]
+  },
+  {
+    "name": "Xhosa",
+    "family": "Niger-Congo",
+    "countries": [
+      "ZA"
+    ]
+  },
+  {
+    "name": "Afrikaans",
+    "family": "Indo-European",
+    "countries": [
+      "ZA",
+      "NA"
+    ]
+  },
+  {
+    "name": "Somali",
+    "family": "Afroasiatic",
+    "countries": [
+      "SO",
+      "ET",
+      "DJ"
+    ]
+  },
+  {
+    "name": "Pashto",
+    "family": "Indo-European",
+    "countries": [
+      "AF",
+      "PK"
+    ]
+  },
+  {
+    "name": "Tagalog",
+    "family": "Austronesian",
+    "countries": [
+      "PH"
+    ]
+  },
+  {
+    "name": "Burmese",
+    "family": "Sino-Tibetan",
+    "countries": [
+      "MM"
+    ]
+  },
+  {
+    "name": "Nepali",
+    "family": "Indo-European",
+    "countries": [
+      "NP",
+      "IN"
+    ]
+  },
+  {
+    "name": "Sinhala",
+    "family": "Indo-European",
+    "countries": [
+      "LK"
+    ]
+  },
+  {
+    "name": "Khmer",
+    "family": "Austroasiatic",
+    "countries": [
+      "KH"
+    ]
+  },
+  {
+    "name": "Uzbek",
+    "family": "Turkic",
+    "countries": [
+      "UZ"
+    ]
+  },
+  {
+    "name": "Kazakh",
+    "family": "Turkic",
+    "countries": [
+      "KZ"
+    ]
+  },
+  {
+    "name": "Azerbaijani",
+    "family": "Turkic",
+    "countries": [
+      "AZ"
+    ]
+  },
+  {
+    "name": "Oromo",
+    "family": "Afroasiatic",
+    "countries": [
+      "ET"
+    ]
+  },
+  {
+    "name": "Tigrinya",
+    "family": "Afroasiatic",
+    "countries": [
+      "ER",
+      "ET"
+    ]
+  },
+  {
+    "name": "Shona",
+    "family": "Niger-Congo",
+    "countries": [
+      "ZW"
+    ]
+  },
+  {
+    "name": "Kinyarwanda",
+    "family": "Niger-Congo",
+    "countries": [
+      "RW"
+    ]
+  },
+  {
+    "name": "Wolof",
+    "family": "Niger-Congo",
+    "countries": [
+      "SN",
+      "GM"
+    ]
+  },
+  {
+    "name": "Akan",
+    "family": "Niger-Congo",
+    "countries": [
+      "GH"
+    ]
+  },
+  {
+    "name": "Lingala",
+    "family": "Niger-Congo",
+    "countries": [
+      "CD",
+      "CG"
+    ]
+  },
+  {
+    "name": "Malagasy",
+    "family": "Austronesian",
+    "countries": [
+      "MG"
+    ]
+  },
+  {
+    "name": "Hausa",
+    "family": "Afroasiatic",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Bade",
+    "family": "Afroasiatic",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Bole",
+    "family": "Afroasiatic",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Ngizim",
+    "family": "Afroasiatic",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Ngas",
+    "family": "Afroasiatic",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Goemai",
+    "family": "Afroasiatic",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Mwaghavul",
+    "family": "Afroasiatic",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Mupun",
+    "family": "Afroasiatic",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Bachama",
+    "family": "Afroasiatic",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Bura",
+    "family": "Afroasiatic",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Kamwe",
+    "family": "Afroasiatic",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Margi",
+    "family": "Afroasiatic",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Tera",
+    "family": "Afroasiatic",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Dghwede",
+    "family": "Afroasiatic",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Mafa",
+    "family": "Afroasiatic",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Wandala",
+    "family": "Afroasiatic",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Dera",
+    "family": "Afroasiatic",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Huba",
+    "family": "Afroasiatic",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Shuwa Arabic",
+    "family": "Afroasiatic",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Yoruba",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Igbo",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Fulfulde",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Itsekiri",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Igala",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Ukwuani",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Ikwerre",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Ekpeye",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Edo",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Esan",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Etsako",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Okpe",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Ibibio",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Efik",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Annang",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Oron",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Obolo",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Nupe",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Idoma",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Alago",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Agatu",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Etulo",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Yala",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Ukaan",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Oko",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Ijaw",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Kalabari",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Defaka",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Tiv",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Jukun",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Mambila",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Eloyi",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Jarawa",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Kulung",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Baatonun",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Busa",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Gun",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Ebira",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Gbagyi",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Berom",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Tarok",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Eggon",
+    "family": "Niger-Congo",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Kanuri",
+    "family": "Nilo-Saharan",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Kanembu",
+    "family": "Nilo-Saharan",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Teda",
+    "family": "Nilo-Saharan",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Zarma",
+    "family": "Nilo-Saharan",
+    "countries": [
+      "NG"
+    ]
+  },
+  {
+    "name": "Dendi",
+    "family": "Nilo-Saharan",
+    "countries": [
+      "NG"
+    ]
+  }
+]

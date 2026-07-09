@@ -31,7 +31,7 @@ const TEMPLATE_COLUMNS = [
 
 // Sample rows that import with zero errors on any database: `name` is present,
 // genders are valid enums, categories are created on the fly, and language/country
-// are left blank (they require slugs that already exist — fill them in yourself).
+// are left blank (they require slugs that already exist - fill them in yourself).
 const TEMPLATE_ROWS: string[][] = [
   ['Amara', '', 'grace and mercy', 'Igbo', 'ah-MAH-rah', 'aˈmara', 'FEMALE', '', '', 'Traditional Names', 'Names Meaning Grace'],
   ['Zaire', '', 'from the great river', 'African', 'zah-EER', '', 'MALE|UNISEX', '', '', 'Modern Names|Place Names', ''],

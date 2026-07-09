@@ -76,7 +76,17 @@ function titleCase(s: string) {
   return s.charAt(0) + s.slice(1).toLowerCase();
 }
 
-export function NameView({ name, actions }: { name: NameWithGraph; actions?: React.ReactNode }) {
+export function NameView({
+  name,
+  actions,
+  byline,
+  children,
+}: {
+  name: NameWithGraph;
+  actions?: React.ReactNode;
+  byline?: React.ReactNode;
+  children?: React.ReactNode;
+}) {
   const byType = (t: string) => name.relationsFrom.filter((r) => r.type === t).map((r) => r.to);
   const variants = byType('VARIANT');
   const nicknames = byType('NICKNAME');
@@ -94,6 +104,7 @@ export function NameView({ name, actions }: { name: NameWithGraph; actions?: Rea
           {name.ipa && <span className="ml-2 font-mono">/{name.ipa}/</span>}
         </p>
       )}
+      {byline}
 
       <h2 id="overview">Overview</h2>
       {name.meaning && (
@@ -166,7 +177,7 @@ export function NameView({ name, actions }: { name: NameWithGraph; actions?: Rea
             {name.famousPeople.map((p) => (
               <li key={p.id}>
                 <strong>{p.fullName}</strong>
-                {p.description ? ` — ${p.description}` : ''}
+                {p.description ? ` - ${p.description}` : ''}
               </li>
             ))}
           </ul>
@@ -228,12 +239,14 @@ export function NameView({ name, actions }: { name: NameWithGraph; actions?: Rea
                 ) : (
                   r.title
                 )}
-                {r.citation ? ` — ${r.citation}` : ''}
+                {r.citation ? ` - ${r.citation}` : ''}
               </li>
             ))}
           </ul>
         </>
       )}
+
+      {children}
     </article>
   );
 }

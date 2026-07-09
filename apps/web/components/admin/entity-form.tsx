@@ -58,7 +58,7 @@ export function EntityForm({
                 defaultValue={defaultValue}
                 className="rounded-md border bg-fd-background px-3 py-2"
               >
-                <option value="">— none —</option>
+                <option value="">- none -</option>
                 {(options[f.name] ?? []).map((o) => (
                   <option key={o.id} value={o.id}>
                     {o.name}

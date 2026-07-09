@@ -63,7 +63,7 @@ export default async function AdminNamesPage({
             {names.map((n) => (
               <tr key={n.id} className="border-b">
                 <td className="py-2 font-medium">{n.name}</td>
-                <td className="py-2 text-fd-muted-foreground">{n.language?.name ?? '—'}</td>
+                <td className="py-2 text-fd-muted-foreground">{n.language?.name ?? '-'}</td>
                 <td className="py-2 text-fd-muted-foreground">{n.slug}</td>
                 <td className="py-2">
                   <div className="flex items-center justify-end gap-3">

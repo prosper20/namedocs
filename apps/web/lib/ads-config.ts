@@ -1,6 +1,6 @@
 // AdSense configuration. Slot IDs are env-driven so they're easy to change.
 // Ads only render in these predefined slots when both the client id and the
-// slot id are configured — no random placement.
+// slot id are configured - no random placement.
 
 export const ADSENSE_CLIENT = process.env.NEXT_PUBLIC_ADSENSE_CLIENT ?? '';
 

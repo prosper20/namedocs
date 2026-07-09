@@ -4,10 +4,10 @@ This guide takes you from a fresh clone to a running NameDocs instance.
 
 ## Prerequisites
 
-- **Node.js ≥ 24** — the repo's pnpm (via corepack) crashes on Node 20. Check with `node -v`.
+- **Node.js ≥ 24** - the repo's pnpm (via corepack) crashes on Node 20. Check with `node -v`.
   - With nvm: `nvm install 24 && nvm use 24` (and optionally `nvm alias default 24`).
 - **pnpm** via corepack (the repo pins `pnpm@11.5.3` in `package.json`). `corepack enable` once, then use `pnpm …`.
-- **A PostgreSQL database** — [Neon](https://neon.tech), [Vercel Postgres](https://vercel.com/storage/postgres), Supabase, or local Postgres.
+- **A PostgreSQL database** - [Neon](https://neon.tech), [Vercel Postgres](https://vercel.com/storage/postgres), Supabase, or local Postgres.
 
 ## 1. Install
 
@@ -51,7 +51,7 @@ pnpm --filter web db:seed        # create the admin user
 pnpm --filter web db:seed:demo   # optional: sample names (Yoruba, etc.)
 ```
 
-> The `db:*` scripts automatically load `apps/web/.env.local` (via dotenv-cli) — no need to export `DATABASE_URL` manually.
+> The `db:*` scripts automatically load `apps/web/.env.local` (via dotenv-cli) - no need to export `DATABASE_URL` manually.
 
 ## 5. Run
 
@@ -70,6 +70,6 @@ pnpm --filter web build
 
 ## Next steps
 
-- [Admin guide](./admin-guide.md) — add names, import CSV/XLSX, write articles.
-- [Architecture](./architecture.md) — how the knowledge graph and rendering work.
-- [Deployment](./deployment.md) — ship to Vercel.
+- [Admin guide](./admin-guide.md) - add names, import CSV/XLSX, write articles.
+- [Architecture](./architecture.md) - how the knowledge graph and rendering work.
+- [Deployment](./deployment.md) - ship to Vercel.

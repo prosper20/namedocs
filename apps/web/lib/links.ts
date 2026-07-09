@@ -1,4 +1,4 @@
-// Canonical URL builder for every entity type — the single source of truth for
+// Canonical URL builder for every entity type - the single source of truth for
 // internal links so the knowledge graph stays consistently interlinked.
 
 export type EntityKind =
