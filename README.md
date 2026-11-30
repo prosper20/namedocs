@@ -6,6 +6,19 @@ names - meanings, origins, pronunciations and naming cultures from around the wo
 Built for SEO and long-term scale (hundreds of thousands of pages), with a documentation-style UI, an
 admin dashboard, bulk import, an article CMS, search and structured data.
 
+**Live:** <https://www.namedocs.online>
+
+![NameDocs home page](docs/screenshots/home-desktop.png)
+
+## Screenshots
+
+| Name entry (desktop) | Home (mobile) | Name entry (mobile) |
+| --- | --- | --- |
+| ![Name entry](docs/screenshots/name-page-desktop.png) | <img src="docs/screenshots/home-mobile.png" width="220" alt="Home on mobile"> | <img src="docs/screenshots/name-page-mobile.png" width="220" alt="Name entry on mobile"> |
+
+Each name page links into the knowledge graph (origin, language, language family, country, continent)
+and carries breadcrumbs, structured data and a discussion thread.
+
 ## Quickstart
 
 > Requires **Node ≥ 24** and pnpm (via corepack), plus a PostgreSQL database.
@@ -82,3 +95,7 @@ Tailwind CSS · Tiptap (article editor) · a vendored Fumadocs-derived UI librar
 ## License
 
 MIT - see [LICENSE](LICENSE).
+
+## Author
+
+Built by [Bobson Prosper Paebi](https://github.com/prosper20) · [Portfolio](https://bubstack-dev.vercel.app)
